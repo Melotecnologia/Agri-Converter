@@ -676,6 +676,9 @@ export default function AreaConverter() {
           <p className="text-muted-foreground text-lg">
             Medições agrícolas precisas para o campo brasileiro
           </p>
+          <p className="text-sm text-muted-foreground/60 tracking-wide">
+            por Amilton Melo
+          </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
